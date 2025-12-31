@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Technical Resume",
+    "job_type": "technical",
+    "job_title": "Software Engineer",
+    "job_description": "Build data pipelines and backend APIs that scale across distributed systems.",
+    "expected_tone": "Corporate Professional"
+  },
+  {
+    "name": "Service Resume",
+    "job_type": "customer_service",
+    "job_title": "Guest Experience Lead",
+    "job_description": "Drive hospitality, coach teams, and ensure exceptional floor operations.",
+    "expected_tone": "Casual Service-Oriented"
+  },
+  {
+    "name": "Managerial Resume",
+    "job_type": "executive",
+    "job_title": "Director of Operations",
+    "job_description": "Lead cross-functional teams, manage budgets, and translate strategy to execution.",
+    "expected_tone": "Corporate Professional"
+  }
+]

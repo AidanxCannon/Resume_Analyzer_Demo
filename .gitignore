@@ -1,0 +1,21 @@
+# Environment files
+.env
+*.env.local
+resume-genius-ui/.env
+resume-genius-ui/.env.local
+
+# Node build artifacts
+resume-genius-ui/node_modules/
+resume-genius-ui/dist/
+
+# Virtual environments
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor/OS
+.DS_Store
+.idea/
+.vscode/

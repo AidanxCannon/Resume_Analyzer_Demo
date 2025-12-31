@@ -1,0 +1,45 @@
+{
+  "$schema": "http://json-schema.org/draft/2020-12/schema",
+  "title": "Structured Resume",
+  "type": "object",
+  "required": ["header", "sections"],
+  "properties": {
+    "header": {
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "email": { "type": "string" },
+        "phone": { "type": "string" },
+        "linkedin": { "type": "string" },
+        "location": { "type": "string" }
+      },
+      "required": ["name"]
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["title", "items"],
+        "properties": {
+          "title": { "type": "string" },
+          "items": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "metadata": {
+            "type": "object",
+            "additionalProperties": true
+          }
+        }
+      }
+    },
+    "tone": {
+      "type": "string",
+      "description": "Tone inferred for this resume (e.g., Corporate Professional, Creative)."
+    },
+    "level": {
+      "type": "string",
+      "description": "Experience level inferred (entry, mid, senior)."
+    }
+  }
+}

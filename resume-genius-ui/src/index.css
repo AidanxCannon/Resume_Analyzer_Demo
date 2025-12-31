@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-slate-950 text-slate-100 min-h-screen;
+}
+
+.resume-preview-surface {
+  background: #ffffff;
+  color: #0f172a;
+  box-shadow: 0 30px 70px -50px rgba(15, 23, 42, 0.8);
+  border-radius: 1.5rem;
+  padding: 2.25rem;
+  transition: transform 150ms ease;
+}
+
+.resume-preview-surface .resume-html {
+  width: 100%;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.resume-preview-surface .resume-html h1,
+.resume-preview-surface .resume-html h2 {
+  font-weight: 700;
+}
+
+.resume-preview-surface .resume-html ul {
+  padding-left: 1.2rem;
+}
